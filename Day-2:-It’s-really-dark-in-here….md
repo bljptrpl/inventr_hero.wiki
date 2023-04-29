@@ -12,7 +12,7 @@ Use 220 Ohm resistor to generate a 0.02272 Amp current.
 
 Add functions to create Morse Code using dash() and dot().
 
-### Future work: 
+### Future work: Morse Code Library
 Find library with entire Morse Code presets. 
 
 
